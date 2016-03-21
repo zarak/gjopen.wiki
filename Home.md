@@ -5,7 +5,7 @@
 - [Behavioural Economics in Action](https://www.edx.org/course/behavioral-economics-action-university-torontox-be101x-0) by University of Toronto
 
 ### Books
-- [Thinking Complexity](http://www.amazon.com/Think-Complexity-Science-Computational-Modeling/dp/1449314635) by Allen B. Downey
+- [Think Complexity: Complexity Science and Computational Modelling](http://www.amazon.com/Think-Complexity-Science-Computational-Modeling/dp/1449314635) by Allen B. Downey
 - [Thinking, Fast and Slow](http://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555) by Daniel Kahneman
 - [Expert Political Judgement](http://www.amazon.com/Expert-Political-Judgment-Good-Know/dp/0691128715) by Philip Tetlock
 - [Superforecasting](http://www.amazon.com/Superforecasting-The-Art-Science-Prediction/dp/0804136696) by Philip Tetlock and Dan Gardner
