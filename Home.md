@@ -5,7 +5,7 @@
 - [Behavioural Economics in Action](https://www.edx.org/course/behavioral-economics-action-university-torontox-be101x-0) by University of Toronto
 
 ### Books
-- [Think Complexity: Complexity Science and Computational Modelling](http://www.amazon.com/Think-Complexity-Science-Computational-Modeling/dp/1449314635) by Allen B. Downey
+- [Think Complexity: Complexity Science and Computational Modelling](http://www.amazon.com/Think-Complexity-Science-Computational-Modeling/dp/1449314635) by Allen Downey
 - [Thinking, Fast and Slow](http://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555) by Daniel Kahneman
 - [Expert Political Judgement](http://www.amazon.com/Expert-Political-Judgment-Good-Know/dp/0691128715) by Philip Tetlock
 - [Superforecasting](http://www.amazon.com/Superforecasting-The-Art-Science-Prediction/dp/0804136696) by Philip Tetlock and Dan Gardner
@@ -16,3 +16,4 @@
 - [Structured Analytic Techniques for Intelligence Analysis](http://www.amazon.com/Structured-Analytic-Techniques-Intelligence-Analysis/dp/1452241511) by Richards Heuer and Randolph Pherson
 - [Crimes Against Logic](http://www.amazon.com/Crimes-Against-Logic-Politicians-Journalists/dp/0071446435) by Jamie Whyte
 - [Intelligence: From Secrets to Policy](http://www.amazon.com/Intelligence-From-Secrets-Policy-Ed/dp/1483307786) by Mark Lowenthal
+- [Think Bayes](http://www.amazon.com/Think-Bayes-Allen-B-Downey-ebook/dp/B00F5BS96Q) by Allen Downey
