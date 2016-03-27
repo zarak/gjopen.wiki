@@ -18,4 +18,4 @@
 - [Intelligence: From Secrets to Policy](http://www.amazon.com/Intelligence-From-Secrets-Policy-Ed/dp/1483307786) by Mark Lowenthal
 - [Logically Fallacious](http://www.amazon.com/Logically-Fallacious-Ultimate-Collection-Fallacies/dp/1456607529) by Bo Bennett
 - [Google Hacking for Penetration Testers](http://www.amazon.com/Google-Hacking-Penetration-Testers-Edition/dp/0128029641) by Johnny Long, Bill Gardner, and Justin Brown
-- http://www.amazon.com/Mining-Social-Web-Facebook-LinkedIn/dp/1449367615
+- [Mining the Social Web](http://www.amazon.com/Mining-Social-Web-Facebook-LinkedIn/dp/1449367615) by Mathew Russel
