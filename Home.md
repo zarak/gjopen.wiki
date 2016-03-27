@@ -16,6 +16,5 @@
 - [Structured Analytic Techniques for Intelligence Analysis](http://www.amazon.com/Structured-Analytic-Techniques-Intelligence-Analysis/dp/1452241511) by Richards Heuer and Randolph Pherson
 - [Crimes Against Logic](http://www.amazon.com/Crimes-Against-Logic-Politicians-Journalists/dp/0071446435) by Jamie Whyte
 - [Intelligence: From Secrets to Policy](http://www.amazon.com/Intelligence-From-Secrets-Policy-Ed/dp/1483307786) by Mark Lowenthal
-- [Think Bayes](http://www.amazon.com/Think-Bayes-Allen-B-Downey-ebook/dp/B00F5BS96Q) by Allen Downey
 - [Logically Fallacious](http://www.amazon.com/Logically-Fallacious-Ultimate-Collection-Fallacies/dp/1456607529) by Bo Bennett
 - [Google Hacking for Penetration Testers](http://www.amazon.com/Google-Hacking-Penetration-Testers-Edition/dp/0128029641) by Johnny Long, Bill Gardner, and Justin Brown
