@@ -3,6 +3,7 @@
 - [Model Thinking](https://www.coursera.org/learn/model-thinking) by University of Michigan
 - [Introduction to Logic](https://www.coursera.org/course/intrologic) by Stanford University
 - [Behavioural Economics in Action](https://www.edx.org/course/behavioral-economics-action-university-torontox-be101x-0) by University of Toronto
+- [Geospatial Intelligence & the Geospatial Revolution](https://www.coursera.org/course/geoint) by Pennsylvania State University
 
 ### Books
 - [Think Complexity: Complexity Science and Computational Modelling](http://www.amazon.com/Think-Complexity-Science-Computational-Modeling/dp/1449314635) by Allen Downey
