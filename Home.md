@@ -4,6 +4,7 @@
 - [Introduction to Logic](https://www.coursera.org/course/intrologic) by Stanford University
 - [Behavioural Economics in Action](https://www.edx.org/course/behavioral-economics-action-university-torontox-be101x-0) by University of Toronto
 - [Geospatial Intelligence & the Geospatial Revolution](https://www.coursera.org/course/geoint) by Pennsylvania State University
+- [Introduction to Probability - The Science of Uncertainty](https://www.edx.org/course/introduction-probability-science-mitx-6-041x-1) by Massachusetts Institute of Technology
 
 ### Books
 - [Think Complexity: Complexity Science and Computational Modelling](http://www.amazon.com/Think-Complexity-Science-Computational-Modeling/dp/1449314635) by Allen Downey
