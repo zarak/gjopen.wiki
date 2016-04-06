@@ -21,3 +21,4 @@
 - [Logically Fallacious](http://www.amazon.com/Logically-Fallacious-Ultimate-Collection-Fallacies/dp/1456607529) by Bo Bennett
 - [Google Hacking for Penetration Testers](http://www.amazon.com/Google-Hacking-Penetration-Testers-Edition/dp/0128029641) by Johnny Long, Bill Gardner, and Justin Brown
 - [Mining the Social Web](http://www.amazon.com/Mining-Social-Web-Facebook-LinkedIn/dp/1449367615) by Mathew Russel
+- [The Tao of Open Source Intelligence](http://www.amazon.com/The-Tao-Open-Source-Intelligence/dp/1849287287) by Stewart Bertram
