@@ -2,6 +2,7 @@
 #### In Progress
 
 - [Red Team: How to Succeed By Thinking Like the Enemy](http://www.amazon.com/Red-Team-Succeed-Thinking-Enemy/dp/0465048943) by Micah Zenko
+- [The Black Swan](http://www.amazon.com/The-Black-Swan-Improbable-Robustness/dp/081297381X) by Nassem Taleb
 
 #### Completed
 - [Structured Analytic Techniques for Intelligence Analysis](http://www.amazon.com/Structured-Analytic-Techniques-Intelligence-Analysis/dp/1452241511) by Richards Heuer and Randolph Pherson
