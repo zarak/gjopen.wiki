@@ -1,6 +1,6 @@
 ### Books
 #### In Progress
-- [Think Complexity: Complexity Science and Computational Modelling](http://www.amazon.com/Think-Complexity-Science-Computational-Modeling/dp/1449314635) by Allen Downey
+
 - [Red Team: How to Succeed By Thinking Like the Enemy](http://www.amazon.com/Red-Team-Succeed-Thinking-Enemy/dp/0465048943) by Micah Zenko
 
 #### Completed
